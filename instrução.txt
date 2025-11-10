@@ -1,0 +1,23 @@
+=== INSTRUÇÃO DE ENTREGA - AVALIAÇÃO III (CSS) ===
+
+Aluno: Brandon Seiji Martins Sumi
+Disciplina: Desenvolvimento de Aplicações I
+Professor: Giácomo Antônio Althoff Bolan
+Curso: Ciência da Computação - UNESC
+
+Requisitos cumpridos:
+[✔] Código HTML indentado corretamente
+[✔] Meta tags e favicon adicionados
+[✔] CSS externo vinculado na pasta /css
+[✔] Layout idêntico ao vídeo
+[✔] Flexbox aplicado corretamente
+[✔] Responsividade funcional
+[✔] Nenhum JavaScript utilizado
+[✔] Estrutura organizada e compactada em .zip
+[✔] Nome do arquivo segue o padrão solicitado
+[✔] Código original, de minha autoria
+
+Link para o site hospedado:
+👉 https://seu-link-aqui.com  (adicione o link se publicar o site)
+
+=== FIM ===
